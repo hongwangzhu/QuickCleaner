@@ -1,0 +1,12 @@
+# Local user rules & UI state
+config.json
+selection_state.json
+
+# Compiled binaries & build/runtime artifacts
+*.exe
+*.pdb
+*.log
+*.bak
+bin/
+obj/
+.vs/

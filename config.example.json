@@ -1,0 +1,60 @@
+{
+  "ProtectedProcesses": [
+    "System", "Idle", "Registry", "MemCompression", "Memory Compression",
+    "smss", "csrss", "wininit", "services", "lsass", "svchost", "winlogon",
+    "dwm", "fontdrvhost", "sihost", "taskhostw", "ctfmon", "conhost",
+    "RuntimeBroker", "SearchHost", "SearchIndexer", "SearchFilterHost",
+    "StartMenuExperienceHost", "ShellExperienceHost", "TextInputHost",
+    "dllhost", "WmiPrvSE", "audiodg", "spoolsv", "WUDFHost",
+    "MsMpEng", "NisSrv", "SecurityHealthService", "SecurityHealthSystray",
+    "ApplicationFrameHost", "SystemSettings", "ShellHost", "explorer",
+    "ssh", "sshd", "ssh-agent",
+    "QuickCleaner", "WindowsTerminal", "OpenConsole", "powershell", "pwsh", "cmd"
+  ],
+  "PresetRules": [
+    {
+      "Id": "wechat_web",
+      "Title": "微信内置网页 / 小程序子进程 (WeChatAppEx)",
+      "Description": "释放小程序与公众号网页占用的内存，不退出微信主账号",
+      "ProcessNames": ["WeChatAppEx"],
+      "DefaultChecked": true,
+      "SafeBadge": "无损推荐"
+    },
+    {
+      "Id": "qq_web",
+      "Title": "QQ 内置网页子进程 (QQEX)",
+      "Description": "清理 QQ 内置浏览器渲染进程，不退出 QQ 主程序",
+      "ProcessNames": ["QQEX"],
+      "DefaultChecked": true,
+      "SafeBadge": "无损推荐"
+    },
+    {
+      "Id": "gameviewer",
+      "Title": "网易 UU 远程后台与画面捕获 (GameViewer)",
+      "Description": "停止 GameViewer 服务及进程，解除对核显桌面合成帧率的拖累",
+      "ProcessNames": ["GameViewer", "GameViewerServer", "GameViewerHealthd"],
+      "ServiceNames": ["GameViewerService"],
+      "DefaultChecked": false,
+      "SafeBadge": "按需清理"
+    },
+    {
+      "Id": "youdao",
+      "Title": "有道词典后台常驻进程 (YoudaoDict)",
+      "Description": "关闭有道词典及取词助手后台进程",
+      "ProcessNames": ["YoudaoDict", "YoudaoDictHelper"],
+      "DefaultChecked": false,
+      "SafeBadge": "按需清理"
+    },
+    {
+      "Id": "mineru",
+      "Title": "MinerU 本地 PDF 解析服务 (mineru-api)",
+      "Description": "仅结束命令行含 mineru 的后台服务，不影响其他 Python 程序",
+      "ProcessNames": ["mineru-api"],
+      "CommandLineKeyword": "mineru",
+      "DefaultChecked": false,
+      "SafeBadge": "按需清理"
+    }
+  ],
+  "AntigravityExePath": "",
+  "HighCpuThresholdPercent": 65.0
+}
