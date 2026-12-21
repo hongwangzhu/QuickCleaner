@@ -1,5 +1,7 @@
 # QuickCleaner — Windows 后台冗余进程安全清理工具
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 轻量级纯 C# WPF Windows 桌面工具，无需额外运行时依赖，利用系统自带 `.NET Framework 4.x` 编译器即可一键构建。支持基于规则清理常见常驻后台与子进程（释放内存与 GPU 合成负载），同时严格保护 Windows 核心系统进程与自定义白名单服务。
 
 ## 核心功能
